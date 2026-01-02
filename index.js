@@ -1,0 +1,18 @@
+var tsString = "";
+tsString = "안녕하세요";
+console.log("String:", tsString);
+var tsNumber = 0;
+tsNumber = 20260102;
+console.log("Number:", tsNumber);
+var tsBoolean = true;
+tsBoolean = false;
+console.log("Boolean:", tsBoolean);
+var tsNull = null;
+tsNull = "안녕하세요";
+console.log("Null:", tsNull);
+var tsAny = null;
+console.log("any:", tsAny);
+tsAny = 123;
+console.log("changed to number:", tsAny);
+tsAny = true;
+console.log("changed to boolean:", tsAny);
